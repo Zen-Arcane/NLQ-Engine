@@ -1,0 +1,484 @@
+
+
+ ░▒▓███████▓▒░░▒▓█▓▒░      ░▒▓██████▓▒░       ░▒▓████████▓▒░▒▓███████▓▒░ ░▒▓██████▓▒░░▒▓█▓▒░▒▓███████▓▒░░▒▓████████▓▒░ 
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░     ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░        
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░     ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░        
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░     ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓██████▓▒░ ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒▒▓███▓▒░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓██████▓▒░   
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░     ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░        
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░     ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░        
+░▒▓█▓▒░░▒▓█▓▒░▒▓████████▓▒░▒▓██████▓▒░       ░▒▓████████▓▒░▒▓█▓▒░░▒▓█▓▒░░▒▓██████▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓████████▓▒░ 
+                            ░▒▓█▓▒░                                                                                   
+                             ░▒▓██▓▒░       
+                             
+                             
+                             
+          (                      )
+          |\    _,--------._    / |
+          | `.,'            `. /  |
+          `  '              ,-'   '
+           \/_         _   (     /
+          (,-.`.    ,',-.`. `__,'
+           |/#\ ),-','#\`= ,'.` |
+           `._/)  -'.\_,'   ) ))|
+           /  (_.)\     .   -'//
+          (  /\____/\    ) )`'\
+           \ |V----V||  ' ,    \
+            |`- -- -'   ,'   \  \      _____
+     ___    |         .'    \ \  `._,-'     `-
+        `.__,`---^---'       \ ` -'
+           -.______  \ . /  ______,-
+                   `.     ,'           
+                                                        
+                             
+******+++++++****  Desc : ******+++++++**** 
+
+An NLQ Engine enables users to query structured databases using natural language by combining NLP, LLM-based reasoning, Retrieval-Augmented Generation (RAG), Agentic AI, self-healing mechanisms, semantic schema mapping, and secure SQL execution to deliver accurate, explainable, and robust query results.         
+
+
+
+Domain : Sales Analytics ( Domain chosen for the project . Can integrate later with any domain )                                                                      
+
+-------------------------------------------------------------------------------------------------------------------------------
+******+++++++****  Tech Stack: ******+++++++**** 
+
+1️⃣ Platform & Environment
+
++----------------------------------------------------------------+
+| Layer       | Technology         | Why                         |
+| ----------- | ------------------ | --------------------------- |
+| OS          | **Ubuntu (Linux)** | Stable, dev + prod friendly |
+| Language    | **Python 3.10+**   | Best AI/NLP ecosystem       |
+| Virtual Env | venv / poetry      | Dependency isolation        |
++----------------------------------------------------------------+
+
+2️⃣ API & Orchestration Layer
+
++------------------------------------------------------------------------+
+| Component         | Tech              | Why                            |
+| ----------------- | ----------------- | ------------------------------ |
+| Backend Framework | **FastAPI**       | Async, fast, clean REST APIs   |
+| ASGI Server       | **Uvicorn**       | Runs FastAPI                   |
+| Validation        | **Pydantic**      | Strong input/output validation |
+| Env Config        | **python-dotenv** | Secure config handling         |
++------------------------------------------------------------------------+
+
+3️⃣ Agentic AI Layer
+
++-----------------------------------------------------------------------+
+| Purpose                | Tech              | Why                      |
+| ---------------------- | ----------------- | ------------------------ |
+| Agent Orchestration    | **LangChain**     | Tool use, chains, agents |
+| Agent Graph (optional) | **LangGraph**     | Multi-agent workflows    |
+| Prompt Control         | LangChain prompts | Deterministic reasoning  |
+| Memory                 | LangChain Memory  | Context retention        |
++-----------------------------------------------------------------------+
+
+
+4️⃣ RAG (Retrieval-Augmented Generation)
+
++---------------------------------------------------------------------+	
+| Component      | Tech                      | Why                    |
+| -------------- | ------------------------- | ---------------------- |
+| Embeddings     | **Sentence-Transformers** | Semantic understanding |
+| Vector Store   | **FAISS**                 | Fast similarity search |
+| Retrieval      | LangChain Retriever       | Context injection      |
+| Knowledge Base | Schema + metadata         | Ground LLM responses   |
++---------------------------------------------------------------------+
+
+5️⃣ Self-Healing & Guardrails
+
++----------------------------------------------------------------+
+| Function        | Tech                | Why                    |
+| --------------- | ------------------- | ---------------------- |
+| Error Detection | DB error inspection | Identify failures      |
+| Query Repair    | LLM + RAG           | Fix invalid SQL        |
+| Retry Policy    | Bounded retries     | Prevent infinite loops |
+| Security        | Rule-based filters  | Block unsafe queries   |
++----------------------------------------------------------------+
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+******+++++++**** Setup env: ******++++++++********
+
+python3 -m venv nlq-env
+source nlq-env/bin/activate
+------------------------------------------------------------------------------------------------------------------------------
+
+******+++++++**** Install Packages: ******++++++++********
+
+1) sudo apt install postgresql
+
+2) pip install sqlalchemy psycopg2-binary ---> Manages DB connections,Prevents SQL injection,Executes generated SQL
+
+3) pip install langchain --> LangChain is used to orchestrate LLM-based reasoning for text-to-SQL generation.
+
+4) pip install sqlglot  ---> sqlglot ensures syntactic correctness and portability of generated SQL queries.
+
+5) pip install openai --> Translate English to SQL;Infer joins, filters, aggregations
+
+6) pip install sqlparse -->Prevents unauthorized data modification via NL queries
+
+7) pip install sentence-transformers  --- >   Convert words → embeddings
+
+8) pip install faiss-cpu --> Finds closest columns/metrics,Enables semantic schema matching
+
+9) pip install pydantic ---> Validate user query, Validate response schema
+
+10) pip install pandas ---> Format tables,Aggregate / post-process data
+
+11) pip install streamlit --> Input box → answer → chart
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+******++++++++******** Application Flow : ******++++++++********
+
+
+	User Query (Natural Language)
+        	↓
+	API Layer (FastAPI)
+        	↓							
+	Intent Understanding Agent																
+        	↓
+	RAG Layer (Schema & Metadata Retrieval)
+        	↓
+	SQL Generation Agent (LLM)
+        	↓
+	Validation & Security Agent
+        	↓
+	Database Execution
+        	↓
+	Self-Healing Loop (if error)
+        	↓
+	Result Explanation Agent
+        	↓
+	Final Response
+
+	
+--------------------------------------------------------------------------------------------------------------------------------
+
+Directory Information
+
+src
+├── api         → HTTP layer only (FastAPI routes)
+├── core        → app config, settings, prompts, constants
+├── db          → DB connection, session, base
+├── middleware  → auth, logging, rate-limit
+├── models      → DB models (SQLAlchemy)
+├── rag         → vector store, retrieval, embeddings
+├── schemas     → request/response validation (Pydantic)
+├── services    → business logic (NLQ brain)
+└── utils       → helpers (SQL safety, parsing, time utils)
+
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+Postgres
+
+
+
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+
+
+psql --version
+
+
+
+sudo -i -u postgres
+psql
+
+
+Admin :
+
+postgresql+psycopg://admin_owner:strongpassword@localhost:5432/sales_analytics
+
+User (Read-only) :
+
+postgresql+psycopg://app_readonly:readonlypassword@localhost:5432/sales_analytics
+
+psql -d sales_analytics -U admin_owner
+__________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+Relations 
+
+1. region
+
+| Field       | Purpose                 |
+| ----------- | ----------------------- |
+| region_id   | Unique identifier       |
+| region_name | Kerala, Karnataka, etc  |
+| zone        | South, North, West, etc |
+
+
+2. sales_rep
+
+| Field        | Purpose             |
+| ------------ | ------------------- |
+| sales_rep_id | Unique rep ID       |
+| rep_name     | Name of rep         |
+| region_id    | Links rep to region |
+
+
+
+3. customer
+
+
+| Field         | Purpose                |
+| ------------- | ---------------------- |
+| customer_id   | Unique ID              |
+| customer_name | Company or individual  |
+| segment       | Retail, Corporate, SMB |
+| region_id     | Customer location      |
+
+
+
+4. product_category
+
+
+| Field         | Purpose                |
+| ------------- | ---------------------- |
+| category_id   | Unique category ID     |
+| category_name | Electronics, Furniture |
+
+
+
+
+5. product
+
+
+| Field         | Purpose                 |
+| ------------- | ----------------------- |
+| product_id    | Unique ID               |
+| product_name  | Name of product         |
+| category_id   | Links to category       |
+| cost_price    | Used to compute profit  |
+| selling_price | Used to compute revenue |
+
+
+
+6. sales_channel
+
+
+| Field        | Purpose                     |
+| ------------ | --------------------------- |
+| channel_id   | Unique ID                   |
+| channel_name | Online, Retail, Distributor |
+
+
+7. dim_date
+
+| Field   | Purpose              |
+| ------- | -------------------- |
+| date_id | The actual date      |
+| year    | For yearly filtering |
+| quarter | For Q1/Q2 analysis   |
+| month   | For monthly charts   |
+
+
+8. sales_transaction
+
+| Field            | Purpose                 |
+| ---------------- | ----------------------- |
+| transaction_id   | Unique sale ID          |
+| date_id          | Links to date dimension |
+| product_id       | What was sold           |
+| customer_id      | Who bought              |
+| sales_rep_id     | Who sold                |
+| channel_id       | How it was sold         |
+| quantity         | Units sold              |
+| discount_percent | Applied discount        |
+
+
+Relationship Overview:
+
+
+region
+   ↑
+sales_rep        customer
+      \          /
+       \        /
+        sales_transaction
+               	↑
+            product
+              		↑
+       product_category
+
+sales_transaction → sales_channel
+sales_transaction → dim_date
+
+__________________________________________________________________________________________________________________________________________________________________________________________
+
+Schemas Knowledge Base ( Stored as Json)
+_____________________
+
+Used for RAG system to refer to understand schema of relations.
+
+
+Format :
+----------
+
+Table Name: sales_transaction
+
+Description:
+This table stores individual sales transactions. Each row represents one sale of a product to a customer.
+
+Columns:
+- transaction_id (integer, primary key)
+- customer_id (integer, foreign key to customer.customer_id)
+- product_id (integer, foreign key to product.product_id)
+- sales_rep_id (integer, foreign key to sales_rep.sales_rep_id)
+- channel_id (integer, foreign key to sales_channel.channel_id)
+- quantity (integer, number of units sold)
+- discount_percent (numeric, discount applied to transaction)
+- transaction_date (date, foreign key to dim_date.date_id)
+
+Business Meaning:
+This is the main fact table used for revenue, quantity, and sales analysis.
+
+
+Stored in : rag/schemas_kb.json
+
+________________________________________________________________________________________________________________________________________________________________________
+
+Vector Store :
+
+FAISS --> Facebook AI Similarity Search.
+
+FAISS requires float32.
+
+faiss.IndexFlatL2(dimension)
+
+This creates a vector index.
+
+
+Index : Data structure to store vectors.
+
+Flat
+
+No compression, no clustering.
+Brute-force search.
+Every query compares against all stored vectors.
+
+L2 - Euclidean distance
+
+Distance formula:
+
+sqrt(sum((a - b)^2)) --> Smaller distance = more similar.
+________________________________________________________________________________________________________________________________________________________________________________
+
+Dot Vs Cosine
+
+Dot ( 2D)
+
+(3,4) · (1,2)
+= (3×1) + (4×2)
+= 3 + 8
+= 11
+
+If two vectors point in same direction → large positive number
+If perpendicular → zero
+If opposite → negative
+
+Dot product measures similarity of direction.
+
+
+
+Cosine
+
+
+cos(θ) = (A · B) / (||A|| ||B||)
+
+
+|| A || --> magnitude of A (length of A)
++-----------------------------------------------+
++						+
++ Length Calculation using Pythagoras theorem.	+
++						+
++ We form a right triangle:			+
++						+
++ 	Base = 3				+
++						+
++ 	Height = 4				+
++						+
++ 	Length =				+
+						+
++ 	√(3² + 4²)				+
++ 	= √(9 + 16)				+
++ 	= √25					+
++ 	= 5					+
++						+
++ 	So:					+
++						+
++ 	||v|| = 5				+
++						+
++	In Higher Dimensions			+
++						+
++	If:					+
++						+
++	v = (x₁, x₂, x₃, ..., xₙ)		+
++						+
++	||v|| = √(x₁² + x₂² + x₃² + ... + xₙ²)	+
++						+
++						+
+-------------------------------------------------
+
+If magnitude was 5, we divide each component by 5:
+
+v = (3,4)
+||v|| = 5
+
+v_normalized = (3/5, 4/5)
+
+Now compute magnitude again:
+
+√((3/5)² + (4/5)²)
+= √(9/25 + 16/25)
+= √(25/25)
+= 1
+
+Now its length is exactly 1.
+
+That’s what normalization does.
+
+
+Two vectors pointing same direction but different lengths:
+
+(3,4)
+(6,8)
+
+They have different magnitudes (5 and 10),
+but same direction.
+
+Normalization makes them identical.
+
+That’s why cosine similarity works.
+
+It measures the angle between vectors.
+
+If:
+
+Angle = 0° → cos = 1 (identical direction)
+
+Angle = 90° → cos = 0 (unrelated)
+
+Angle = 180° → cos = -1 (opposite)
+
+So cosine similarity = direction similarity.
+
+___________________________________________________________________________________________________________________________________________________________________________________________
+
+CREATE INDEX idx_conversations_user ON conversations(user_id);
+
+CREATE INDEX idx_messages_conversation
+ON messages(conversation_id);
+
+CREATE INDEX idx_messages_created_at
+ON messages(created_at);
+
+
+
+__________________________________________________________________________________________________
+
+
+

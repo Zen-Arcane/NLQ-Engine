@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sales_transaction",
+    "table_name": "sales_transaction",
+    "type": "schema",
+    "content": "Table Name: sales_transaction\n\nDescription:\nThis table stores individual sales transactions. Each row represents one sale of a product to a customer.\n\nColumns:\n- transaction_id (integer, primary key)\n- customer_id (integer, foreign key to customer.customer_id)\n- product_id (integer, foreign key to product.product_id)\n- sales_rep_id (integer, foreign key to sales_rep.sales_rep_id)\n- channel_id (integer, foreign key to sales_channel.channel_id)\n- quantity (integer, number of units sold)\n- discount_percent (numeric, discount applied to transaction)\n- transaction_date (date, foreign key to dim_date.date_id)\n\nBusiness Meaning:\nThis is the main fact table used for revenue, quantity, and sales analysis."
+  },
+  {
+    "id": "product",
+    "table_name": "product",
+    "type": "schema",
+    "content": "Table Name: product\n\nDescription:\nStores product details available for sale.\n\nColumns:\n- product_id (integer, primary key)\n- product_name (text, name of product)\n- selling_price (numeric, price at which product is sold)\n- cost_price (numeric, cost of product)\n- category_id (integer, foreign key to product_category.category_id)\n\nBusiness Meaning:\nUsed for revenue calculations and product performance analysis."
+  },
+  {
+    "id": "product_category",
+    "table_name": "product_category",
+    "type": "schema",
+    "content": "Table Name: product_category\n\nDescription:\nStores product category classifications.\n\nColumns:\n- category_id (integer, primary key)\n- category_name (text, category of products)\n\nBusiness Meaning:\nUsed to group products into categories for sales analysis."
+  },
+  {
+    "id": "customer",
+    "table_name": "customer",
+    "type": "schema",
+    "content": "Table Name: customer\n\nDescription:\nStores customer information.\n\nColumns:\n- customer_id (integer, primary key)\n- customer_name (text, name of customer)\n- segment (text, customer segment classification)\n- region_id (integer, foreign key to region.region_id)\n\nBusiness Meaning:\nUsed to analyze sales by customer and customer segment."
+  },
+  {
+    "id": "region",
+    "table_name": "region",
+    "type": "schema",
+    "content": "Table Name: region\n\nDescription:\nStores geographical region information.\n\nColumns:\n- region_id (integer, primary key)\n- region_name (text, name of region)\n- zone (text, larger geographical grouping)\n\nBusiness Meaning:\nUsed to analyze sales performance by region and zone."
+  },
+  {
+    "id": "sales_rep",
+    "table_name": "sales_rep",
+    "type": "schema",
+    "content": "Table Name: sales_rep\n\nDescription:\nStores sales representative information.\n\nColumns:\n- sales_rep_id (integer, primary key)\n- rep_name (text, name of sales representative)\n- region_id (integer, foreign key to region.region_id)\n\nBusiness Meaning:\nUsed to evaluate sales representative performance across regions."
+  },
+  {
+    "id": "sales_channel",
+    "table_name": "sales_channel",
+    "type": "schema",
+    "content": "Table Name: sales_channel\n\nDescription:\nStores sales channel information.\n\nColumns:\n- channel_id (integer, primary key)\n- channel_name (text, name of sales channel such as online, retail, distributor)\n\nBusiness Meaning:\nUsed to analyze sales distribution across different channels."
+  },
+  {
+    "id": "dim_date",
+    "table_name": "dim_date",
+    "type": "schema",
+    "content": "Table Name: dim_date\n\nDescription:\nStores date dimension data for time-based analysis.\n\nColumns:\n- date_id (date, primary key)\n- year (integer, calendar year)\n- quarter (integer, quarter of year)\n- month (integer, month number)\n\nBusiness Meaning:\nUsed for time-based sales analysis such as monthly, quarterly, and yearly trends."
+  }
+]

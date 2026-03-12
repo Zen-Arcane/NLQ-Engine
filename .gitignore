@@ -1,0 +1,23 @@
+#python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#virtual environment
+nlq-env/
+venv/
+
+
+.env
+
+.DS_Store
+*.log
+
+dist/
+build/
+
+
+node-modules/
+

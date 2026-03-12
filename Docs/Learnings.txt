@@ -1,0 +1,8 @@
+DocStrings ---> """ text """
+
+
+CREATE ROLE admin_owner LOGIN PASSWORD 'Arc@db#004';
+CREATE ROLE app_readonly LOGIN PASSWORD 'User@db#004';
+
+ALTER DATABASE sales_analytics OWNER TO admin_owner;
+
